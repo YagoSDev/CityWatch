@@ -1,6 +1,6 @@
 ![CityWatch — tela inicial e mapa do app](assets/brand/citywatch-capa.jpg)
 
-# CityWatch
+# CityWatch 🏆
 
 **Sua cidade, nossa comunidade.**
 
