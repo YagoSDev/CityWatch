@@ -10,7 +10,7 @@ CityWatch ajuda moradores a registrar problemas urbanos, consultar ocorrências 
 
 O projeto foi desenvolvido para a **Global Solution FIAP**. O núcleo Python funciona no terminal e organiza ocorrências fictícias com estruturas de dados e indicadores. O aplicativo React Native/Expo amplia a experiência com mapa, agenda e participação comunitária.
 
-[Projeto e próximos passos](docs/visao-do-produto.md) · [Capturas](#telas-do-aplicativo) · [Demonstrações](#demonstrações) · [Diagramas](#fluxo-e-arquitetura) · [Execução](#executar-a-versão-acadêmica) · [Validação](#testes-e-evidências) · [Entrega](#links-e-entrega)
+[Projeto e próximos passos](docs/visao-do-produto.md) · [Capturas](#telas-do-aplicativo) · [Demonstrações](#demonstrações) · [Diagramas](#fluxo-e-arquitetura) · [Execução](#executar-a-versão-acadêmica) · [Validação](#testes-e-evidências)
 
 ## Telas do aplicativo
 
@@ -278,18 +278,7 @@ Ao implementar a triagem e o histórico, ficou claro que cada estrutura resolve 
 | Integrante | Yago Souza Araujo |
 | RM | 575200 |
 | GitHub | [YagoSDev](https://github.com/YagoSDev) |
-| Tutor(a) | Nome não informado; completar se exigido pela turma |
-| Participação na competição | **A confirmar pelo autor.** O modelo pede essa decisão, mas o enunciado não detalha a competição |
 | Vídeo de apresentação | [CityWatch no YouTube](https://www.youtube.com/watch?v=shDn8X4PDFI) |
 
-A atividade aberta no FIAP ON informa entrega na Fase 4, até **19/11/2026 às 23h59**. Há divergência entre o título “1º Semestre” e o corpo “2026.2”; a identificação da edição/pasta deve ser conferida na turma. Não foi inventada uma matrícula de turma ou edição para preencher essa lacuna.
-
-## Links e entrega
-
-- Repositório do projeto: [YagoSDev/CityWatch](https://github.com/YagoSDev/CityWatch), com o código, a documentação e as evidências da entrega.
-- Vídeo de apresentação: [CityWatch no YouTube](https://www.youtube.com/watch?v=shDn8X4PDFI).
-- Competição: a confirmar; não foi escolhida automaticamente.
-
-O acesso público ao repositório foi confirmado sem login. O [TXT da entrega](entrega/CityWatch-FIAP.txt) contém as duas URLs exigidas. [Situação da entrega](entrega/PENDENCIAS.md).
 
 A referência de estrutura da FIAP possui atribuição CC BY 4.0; consulte [atribuição do modelo](docs/atribuicao_modelo.md). Nenhuma licença para código ou imagens de terceiros foi presumida.
