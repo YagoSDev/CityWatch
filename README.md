@@ -228,7 +228,6 @@ docs/roteiro_video.md         demonstração planejada
 docs/matriz_conformidade.md   checklist com evidências
 tests/, backend/tests/       testes automatizados
 scripts/preparar_entrega.py   empacotamento e geração do TXT quando houver vídeo
-entrega/                     pacote publicável e situação da entrega
 ```
 
 Adotamos as pastas pertinentes do [modelo oficial FIAP](https://github.com/equipe1ccon/FIAP-PORTFOLIO-1CCON/tree/master), que permite adaptar diretórios à natureza do projeto. `notebooks/` não é necessário para este trabalho. O projeto existente foi preservado; não foi criada uma cópia independente das regras de negócio.

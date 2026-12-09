@@ -12,13 +12,10 @@ RAIZ = Path(__file__).resolve().parents[1]
 PASTAS = {'src', 'backend', 'data', 'docs', 'assets', 'tests', 'scripts', 'patches', 'supabase'}
 EXTENSOES = {'.py', '.ts', '.tsx', '.mjs', '.js', '.json', '.md', '.txt', '.csv', '.png', '.jpg', '.jpeg', '.gif', '.webp', '.patch', '.sql'}
 RAIZ_ARQUIVOS = {'.gitignore', '.env.example', 'README.md', 'app.json', 'package.json', 'package-lock.json', 'tsconfig.json', 'eslint.config.js'}
-ARQUIVOS_EXTRAS = {'entrega/PENDENCIAS.md'}
 
 
 def permitido(path: Path):
     relative = path.relative_to(RAIZ)
-    if relative.as_posix() in ARQUIVOS_EXTRAS:
-        return True
     if len(relative.parts) == 1:
         return relative.name in RAIZ_ARQUIVOS
     if relative.parts[0] not in PASTAS or path.suffix.lower() not in EXTENSOES:
@@ -45,7 +42,7 @@ def validar_links(repo: str, video: str):
 def pacote(destino: Path):
     if destino.exists():
         raise ValueError('A pasta de saída já existe. Escolha outro destino para preservar o pacote anterior.')
-    files = [RAIZ / name for name in sorted(RAIZ_ARQUIVOS | ARQUIVOS_EXTRAS) if (RAIZ / name).is_file()]
+    files = [RAIZ / name for name in sorted(RAIZ_ARQUIVOS) if (RAIZ / name).is_file()]
     for name in sorted(PASTAS):
         folder = RAIZ / name
         if folder.is_dir():
