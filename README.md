@@ -4,6 +4,8 @@
 
 **Sua cidade, nossa comunidade.**
 
+> 🏆 **Vencedor na categoria Citizen Tech da Global Solution 2026.2 da FIAP.**
+
 CityWatch ajuda moradores a registrar problemas urbanos, consultar ocorrências em um mapa e acompanhar demandas locais. Uma passagem inacessível ou um poste apagado pode virar um relato com descrição e local. A fotografia é opcional.
 
 O projeto foi desenvolvido para a **Global Solution FIAP**. O núcleo Python funciona no terminal e organiza ocorrências fictícias com estruturas de dados e indicadores. O aplicativo React Native/Expo amplia a experiência com mapa, agenda e participação comunitária.
